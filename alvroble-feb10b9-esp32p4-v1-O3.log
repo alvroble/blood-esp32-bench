@@ -1,0 +1,309 @@
+ESP-ROM:esp32p4-eco2-20240710
+Build:Jul 10 2024
+rst:0x1 (POWERON),boot:0x10f (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x4ff33ce0,len:0x164c
+load:0x4ff29ed0,len:0xe08
+load:0x4ff2cbd0,len:0x3588
+entry 0x4ff29eda
+I (25) boot: ESP-IDF v5.5.2 2nd stage bootloader
+I (26) boot: compile time Dec 27 2026 15:17:01
+I (26) boot: Multicore bootloader
+I (27) boot: chip revision: v1.0
+I (29) boot: efuse block revision: v0.3
+I (32) boot.esp32p4: SPI Speed      : 80MHz
+I (36) boot.esp32p4: SPI Mode       : DIO
+I (40) boot.esp32p4: SPI Flash Size : 4MB
+I (44) boot: Enabling RNG early entropy source...
+I (48) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (70) boot:  2 factory          factory app      00 00 00010000 00100000
+I (78) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=40020020 size=0ce18h ( 52760) map
+I (97) esp_image: segment 1: paddr=0001ce40 vaddr=30100000 size=00044h (    68) load
+I (99) esp_image: segment 2: paddr=0001ce8c vaddr=4ff00000 size=0318ch ( 12684) load
+I (106) esp_image: segment 3: paddr=00020020 vaddr=40000020 size=17c74h ( 97396) map
+I (127) esp_image: segment 4: paddr=00037c9c vaddr=4ff0318c size=0c9e0h ( 51680) load
+I (141) boot: Loaded app from partition at offset 0x10000
+I (142) boot: Disabling RNG early entropy source...
+I (154) cpu_start: Multicore app
+I (163) cpu_start: GPIO 38 and 37 are used as console UART I/O pins
+I (164) cpu_start: Pro cpu start user code
+I (164) cpu_start: cpu freq: 360000000 Hz
+I (166) app_init: Application information:
+I (170) app_init: Project name:     blood_esp32_bench
+I (174) app_init: App version:      c2bb5e9
+I (178) app_init: Compile time:     Dec 27 2026 15:16:26
+I (183) app_init: ELF file SHA256:  3d08f5360...
+I (188) app_init: ESP-IDF:          v5.5.2
+I (191) efuse_init: Min chip rev:     v0.1
+I (195) efuse_init: Max chip rev:     v1.99 
+I (199) efuse_init: Chip rev:         v1.0
+I (203) heap_init: Initializing. RAM available for dynamic allocation:
+I (209) heap_init: At 4FF2A5A0 len 00010A20 (66 KiB): RETENT_RAM
+I (215) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM
+I (220) heap_init: At 4FF40000 len 00060000 (384 KiB): RAM
+I (226) heap_init: At 50108080 len 00007F80 (31 KiB): RTCRAM
+I (231) heap_init: At 30100044 len 00001FBC (7 KiB): TCM
+I (236) spi_flash: detected chip: gd
+I (239) spi_flash: flash io: dio
+W (242) spi_flash: Detected size(32768k) larger than the size in the binary image header(4096k). Using the size in the binary image header.
+I (254) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (261) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (267) main_task: Started on CPU0
+I (277) main_task: Calling app_main()
+BENCH,1,esp32p4,v1.0,360,alvroble-feb10b9,O3,v5.5.2
+RESULT,call,gcc,11008,11008,11010
+RESULT,call,clang,12008,12008,12011
+RESULT,call,checked,13014,13014,13030
+RESULT,call,blood,709064,716984,719576
+RESULT,fib,gcc,498402,498415,499689
+RESULT,fib,clang,627622,627623,628952
+RESULT,fib,checked,935075,935077,936428
+RESULT,fib,blood,999437,999700,1000769
+RESULT,crc32,gcc,180434,180442,180594
+RESULT,crc32,clang,180433,180441,180625
+RESULT,crc32,checked,196815,196823,198217
+RESULT,crc32,blood,345165,345185,346589
+RESULT,fnv1a,gcc,163931,163939,164075
+RESULT,fnv1a,clang,163929,163937,164073
+RESULT,fnv1a,checked,163928,163936,164072
+RESULT,fnv1a,blood,312222,312233,313577
+RESULT,sha256,gcc,1309924,1310069,1311452
+RESULT,sha256,clang,1248508,1248662,1249917
+RESULT,sha256,checked,1298698,1298838,1300209
+RESULT,sha256,blood,1425692,1426100,1427825
+RESULT,sieve,gcc,470683,470701,472120
+RESULT,sieve,clang,551574,551629,553077
+RESULT,sieve,checked,584630,584663,586057
+RESULT,sieve,blood,1132550,1134276,1135345
+RESULT,heapsort,gcc,464858,464912,466305
+RESULT,heapsort,clang,502158,502641,504455
+RESULT,heapsort,checked,539534,539598,540959
+RESULT,heapsort,blood,1075148,1075433,1076567
+RESULT,matmul,gcc,308603,308606,310248
+RESULT,matmul,clang,342333,342336,343984
+RESULT,matmul,checked,705781,705871,707447
+RESULT,matmul,blood,1338770,1338794,1340431
+RESULT,mandelbrot,gcc,1816052,2194635,2215525
+RESULT,mandelbrot,clang,2021466,2023004,2023079
+RESULT,mandelbrot,checked,2296772,2298287,2298424
+RESULT,mandelbrot,blood,2027122,2028680,2028763
+RESULT,blend565,gcc,245788,245790,247151
+RESULT,blend565,clang,245791,245791,247101
+RESULT,blend565,checked,491550,491550,492883
+RESULT,blend565,blood,361235,361268,362573
+RESULT,vec,gcc,60340,60358,60376
+RESULT,vec,clang,72049,72085,73511
+RESULT,vec,checked,72293,72347,73717
+RESULT,vec,blood,168214,168284,170236
+BENCH OK,0
+I (3387) main_task: Returned from app_main()
+ESP-ROM:esp32p4-eco2-20240710
+Build:Jul 10 2024
+rst:0x1 (POWERON),boot:0x10f (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x4ff33ce0,len:0x164c
+load:0x4ff29ed0,len:0xe08
+load:0x4ff2cbd0,len:0x3588
+entry 0x4ff29eda
+I (25) boot: ESP-IDF v5.5.2 2nd stage bootloader
+I (26) boot: compile time Dec 27 2026 15:17:01
+I (26) boot: Multicore bootloader
+I (27) boot: chip revision: v1.0
+I (29) boot: efuse block revision: v0.3
+I (32) boot.esp32p4: SPI Speed      : 80MHz
+I (36) boot.esp32p4: SPI Mode       : DIO
+I (40) boot.esp32p4: SPI Flash Size : 4MB
+I (44) boot: Enabling RNG early entropy source...
+I (48) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (70) boot:  2 factory          factory app      00 00 00010000 00100000
+I (78) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=40020020 size=0ce18h ( 52760) map
+I (97) esp_image: segment 1: paddr=0001ce40 vaddr=30100000 size=00044h (    68) load
+I (99) esp_image: segment 2: paddr=0001ce8c vaddr=4ff00000 size=0318ch ( 12684) load
+I (106) esp_image: segment 3: paddr=00020020 vaddr=40000020 size=17c74h ( 97396) map
+I (127) esp_image: segment 4: paddr=00037c9c vaddr=4ff0318c size=0c9e0h ( 51680) load
+I (141) boot: Loaded app from partition at offset 0x10000
+I (142) boot: Disabling RNG early entropy source...
+I (154) cpu_start: Multicore app
+I (163) cpu_start: GPIO 38 and 37 are used as console UART I/O pins
+I (164) cpu_start: Pro cpu start user code
+I (164) cpu_start: cpu freq: 360000000 Hz
+I (166) app_init: Application information:
+I (170) app_init: Project name:     blood_esp32_bench
+I (174) app_init: App version:      c2bb5e9
+I (178) app_init: Compile time:     Dec 27 2026 15:16:26
+I (183) app_init: ELF file SHA256:  3d08f5360...
+I (188) app_init: ESP-IDF:          v5.5.2
+I (191) efuse_init: Min chip rev:     v0.1
+I (195) efuse_init: Max chip rev:     v1.99 
+I (199) efuse_init: Chip rev:         v1.0
+I (203) heap_init: Initializing. RAM available for dynamic allocation:
+I (209) heap_init: At 4FF2A5A0 len 00010A20 (66 KiB): RETENT_RAM
+I (215) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM
+I (220) heap_init: At 4FF40000 len 00060000 (384 KiB): RAM
+I (226) heap_init: At 50108080 len 00007F80 (31 KiB): RTCRAM
+I (231) heap_init: At 30100044 len 00001FBC (7 KiB): TCM
+I (236) spi_flash: detected chip: gd
+I (239) spi_flash: flash io: dio
+W (242) spi_flash: Detected size(32768k) larger than the size in the binary image header(4096k). Using the size in the binary image header.
+I (254) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (261) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (267) main_task: Started on CPU0
+I (277) main_task: Calling app_main()
+BENCH,1,esp32p4,v1.0,360,alvroble-feb10b9,O3,v5.5.2
+RESULT,call,gcc,11008,11008,11010
+RESULT,call,clang,12008,12008,12011
+RESULT,call,checked,13014,13014,13030
+RESULT,call,blood,715040,717349,719546
+RESULT,fib,gcc,498402,498415,499695
+RESULT,fib,clang,627622,627623,628943
+RESULT,fib,checked,935075,935077,936404
+RESULT,fib,blood,999432,999699,1000769
+RESULT,crc32,gcc,180434,180442,180582
+RESULT,crc32,clang,180433,180441,180629
+RESULT,crc32,checked,196815,196823,198185
+RESULT,crc32,blood,345157,345179,346553
+RESULT,fnv1a,gcc,163931,163939,164075
+RESULT,fnv1a,clang,163929,163937,164073
+RESULT,fnv1a,checked,163928,163936,164072
+RESULT,fnv1a,blood,312223,312229,313583
+RESULT,sha256,gcc,1309924,1310070,1311460
+RESULT,sha256,clang,1248503,1248661,1249913
+RESULT,sha256,checked,1298698,1299569,1300952
+RESULT,sha256,blood,1425692,1426469,1427821
+RESULT,sieve,gcc,470683,470701,472140
+RESULT,sieve,clang,552747,552778,554241
+RESULT,sieve,checked,584613,584649,586029
+RESULT,sieve,blood,1132544,1134280,1135351
+RESULT,heapsort,gcc,464858,464914,466285
+RESULT,heapsort,clang,502182,502222,504312
+RESULT,heapsort,checked,539532,539590,540945
+RESULT,heapsort,blood,1075141,1075428,1076565
+RESULT,matmul,gcc,308603,308606,310270
+RESULT,matmul,clang,342333,342336,343988
+RESULT,matmul,checked,705781,705871,707463
+RESULT,matmul,blood,1338760,1338775,1341805
+RESULT,mandelbrot,gcc,1816053,1817608,2197690
+RESULT,mandelbrot,clang,2021466,2023012,2023078
+RESULT,mandelbrot,checked,2296772,2298300,2298373
+RESULT,mandelbrot,blood,2027112,2028698,2028789
+RESULT,blend565,gcc,245788,245790,247164
+RESULT,blend565,clang,245791,245791,247101
+RESULT,blend565,checked,491550,491550,492884
+RESULT,blend565,blood,361237,361262,362579
+RESULT,vec,gcc,60314,60320,60336
+RESULT,vec,clang,72017,72059,73505
+RESULT,vec,checked,72265,72295,73665
+RESULT,vec,blood,168218,168276,170149
+BENCH OK,0
+I (3377) main_task: Returned from app_main()
+ESP-ROM:esp32p4-eco2-20240710
+Build:Jul 10 2024
+rst:0x1 (POWERON),boot:0x10f (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x4ff33ce0,len:0x164c
+load:0x4ff29ed0,len:0xe08
+load:0x4ff2cbd0,len:0x3588
+entry 0x4ff29eda
+I (25) boot: ESP-IDF v5.5.2 2nd stage bootloader
+I (26) boot: compile time Dec 27 2026 15:17:01
+I (26) boot: Multicore bootloader
+I (27) boot: chip revision: v1.0
+I (29) boot: efuse block revision: v0.3
+I (32) boot.esp32p4: SPI Speed      : 80MHz
+I (36) boot.esp32p4: SPI Mode       : DIO
+I (40) boot.esp32p4: SPI Flash Size : 4MB
+I (44) boot: Enabling RNG early entropy source...
+I (48) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (70) boot:  2 factory          factory app      00 00 00010000 00100000
+I (78) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=40020020 size=0ce18h ( 52760) map
+I (97) esp_image: segment 1: paddr=0001ce40 vaddr=30100000 size=00044h (    68) load
+I (99) esp_image: segment 2: paddr=0001ce8c vaddr=4ff00000 size=0318ch ( 12684) load
+I (106) esp_image: segment 3: paddr=00020020 vaddr=40000020 size=17c74h ( 97396) map
+I (127) esp_image: segment 4: paddr=00037c9c vaddr=4ff0318c size=0c9e0h ( 51680) load
+I (141) boot: Loaded app from partition at offset 0x10000
+I (142) boot: Disabling RNG early entropy source...
+I (154) cpu_start: Multicore app
+I (163) cpu_start: GPIO 38 and 37 are used as console UART I/O pins
+I (164) cpu_start: Pro cpu start user code
+I (164) cpu_start: cpu freq: 360000000 Hz
+I (166) app_init: Application information:
+I (170) app_init: Project name:     blood_esp32_bench
+I (174) app_init: App version:      c2bb5e9
+I (178) app_init: Compile time:     Dec 27 2026 15:16:26
+I (183) app_init: ELF file SHA256:  3d08f5360...
+I (188) app_init: ESP-IDF:          v5.5.2
+I (191) efuse_init: Min chip rev:     v0.1
+I (195) efuse_init: Max chip rev:     v1.99 
+I (199) efuse_init: Chip rev:         v1.0
+I (203) heap_init: Initializing. RAM available for dynamic allocation:
+I (209) heap_init: At 4FF2A5A0 len 00010A20 (66 KiB): RETENT_RAM
+I (215) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM
+I (220) heap_init: At 4FF40000 len 00060000 (384 KiB): RAM
+I (226) heap_init: At 50108080 len 00007F80 (31 KiB): RTCRAM
+I (231) heap_init: At 30100044 len 00001FBC (7 KiB): TCM
+I (236) spi_flash: detected chip: gd
+I (239) spi_flash: flash io: dio
+W (242) spi_flash: Detected size(32768k) larger than the size in the binary image header(4096k). Using the size in the binary image header.
+I (254) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (261) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (267) main_task: Started on CPU0
+I (277) main_task: Calling app_main()
+BENCH,1,esp32p4,v1.0,360,alvroble-feb10b9,O3,v5.5.2
+RESULT,call,gcc,11008,11008,11010
+RESULT,call,clang,12008,12008,12011
+RESULT,call,checked,13014,13014,13030
+RESULT,call,blood,712051,717037,719523
+RESULT,fib,gcc,498402,498415,499729
+RESULT,fib,clang,627622,627623,628919
+RESULT,fib,checked,935075,935077,936358
+RESULT,fib,blood,999431,999698,1002261
+RESULT,crc32,gcc,180434,180442,180604
+RESULT,crc32,clang,180433,180441,180619
+RESULT,crc32,checked,196815,196823,198265
+RESULT,crc32,blood,345165,345185,346555
+RESULT,fnv1a,gcc,163931,163939,164075
+RESULT,fnv1a,clang,163929,163937,164073
+RESULT,fnv1a,checked,163928,163936,164072
+RESULT,fnv1a,blood,312222,312233,313583
+RESULT,sha256,gcc,1309927,1310068,1311421
+RESULT,sha256,clang,1248511,1248661,1249943
+RESULT,sha256,checked,1299445,1299579,1300935
+RESULT,sha256,blood,1425692,1426118,1427091
+RESULT,sieve,gcc,470683,470701,472101
+RESULT,sieve,clang,552780,552818,554178
+RESULT,sieve,checked,584613,584646,586019
+RESULT,sieve,blood,1132548,1134286,1135395
+RESULT,heapsort,gcc,464858,464914,466227
+RESULT,heapsort,clang,502176,502205,504517
+RESULT,heapsort,checked,539604,539605,540933
+RESULT,heapsort,blood,1075141,1075454,1077418
+RESULT,matmul,gcc,308603,308606,310240
+RESULT,matmul,clang,342333,342336,343963
+RESULT,matmul,checked,705781,705871,707426
+RESULT,matmul,blood,1338764,1338789,1341705
+RESULT,mandelbrot,gcc,1816071,1817588,1817636
+RESULT,mandelbrot,clang,2021466,2023005,2023048
+RESULT,mandelbrot,checked,2296772,2298297,2298381
+RESULT,mandelbrot,blood,2027119,2028679,2028799
+RESULT,blend565,gcc,245788,245790,247117
+RESULT,blend565,clang,245791,245791,247091
+RESULT,blend565,checked,491550,491550,492893
+RESULT,blend565,blood,361236,361268,362593
+RESULT,vec,gcc,60310,60316,60370
+RESULT,vec,clang,72011,72049,73479
+RESULT,vec,checked,72285,72305,73647
+RESULT,vec,blood,168183,168187,170099
+BENCH OK,0
+I (3367) main_task: Returned from app_main()
