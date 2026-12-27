@@ -64,18 +64,18 @@ export BLOOD=/tmp/blood-esp BLOOD_STD_STORE=/tmp/std-esp BLOOD_CC=/path/to/clang
 export BLOOD=/tmp/blood-adonm BLOOD_STD_STORE=/tmp/std-adonm BLOOD_CC=/path/to/clang-19/bin/clang
 ```
 
-Then name the port, the chip and the optimization level (`3` or `s`):
+Then name the port, with its commit (`alvroble-feb10b9`, say), the chip and the optimization level (`3` or `s`):
 
 ```sh
-tools/build.sh alvroble esp32s3 3      # or esp32p4-v1 (chips before revision 3.0), esp32p4-v3
+tools/build.sh alvroble-feb10b9 esp32s3 3      # or esp32p4-v1 (chips before revision 3.0), esp32p4-v3
 ```
 
 It prints the path of an image to flash at offset 0. **That replaces what is on the board.**
 
 ```sh
-esptool --port PORT write-flash 0 build/alvroble-esp32s3-O3/bench.bin
-python tools/capture.py PORT alvroble-esp32s3-O3.log     # three boots
-python tools/report.py alvroble-esp32s3-O3.log
+esptool --port PORT write-flash 0 build/alvroble-feb10b9-esp32s3-O3/bench.bin
+python tools/capture.py PORT alvroble-feb10b9-esp32s3-O3.log     # three boots
+python tools/report.py alvroble-feb10b9-esp32s3-O3.log
 ```
 
 `build/*/size.json` says how much flash each variant takes: the sum of `libkernels.a` is Blood with its runtime, and `clang.o`,
