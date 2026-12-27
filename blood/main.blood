@@ -1,0 +1,204 @@
+/// The Blood side of the benchmark. `c/kernels.h` holds the same algorithms in C, line by line.
+///
+/// This is ordinary Blood: indexes are bounds-checked and `+`, `-`, `*` trap on overflow. Only the
+/// arithmetic that must wrap (hashes) says so.
+namespace kernels;
+
+/// One addition: the cost of calling Blood from C.
+@export("blood_add")
+pub fn add(a: u32, b: u32) -> u32 { a + b }
+
+/// Naive recursion: the cost of a call.
+fn fib(n: u32) -> u32 { if n < 2 { n } else { fib(n - 1) + fib(n - 2) } }
+
+@export("blood_fib")
+pub fn fib_export(n: u32) -> u32 { fib(n) }
+
+/// CRC-32, one byte at a time through a table that C passes in.
+@export("blood_crc32")
+pub fn crc32(table: [u32], data: [u8]) -> u32 {
+    let c: u32 = 0xFFFFFFFF
+    for i in 0..data.len {
+        c = table[((c ^ data[i].to_u32()) & 255).to_u64()] ^ (c >> 8)
+    }
+    c ^ 0xFFFFFFFF
+}
+
+/// 64-bit FNV-1a: a 64-bit multiply on a 32-bit chip.
+@export("blood_fnv1a")
+pub fn fnv1a(data: [u8]) -> u64 {
+    let h: u64 = 14695981039346656037
+    for i in 0..data.len {
+        h = (h ^ data[i].to_u64()).wrapping_mul(1099511628211)
+    }
+    h
+}
+
+/// SHA-256 over whole 64-byte blocks, with no padding. `k` holds the round constants.
+@export("blood_sha256")
+pub fn sha256(k: [u32], data: [u8], mut state: [u32]) {
+    let w: [u32; 64] = [0u32; 64]
+    let at: u64 = 0
+    while at + 64 <= data.len {
+        for i in 0..16 {
+            let p = at + i * 4
+            w[i] = (data[p].to_u32() << 24) | (data[p + 1].to_u32() << 16) | (data[p + 2].to_u32() << 8) | data[p + 3].to_u32()
+        }
+        for i in 16..64 {
+            let x = w[i - 15]
+            let y = w[i - 2]
+            let s0 = x.rotate_right(7) ^ x.rotate_right(18) ^ (x >> 3)
+            let s1 = y.rotate_right(17) ^ y.rotate_right(19) ^ (y >> 10)
+            w[i] = w[i - 16].wrapping_add(s0).wrapping_add(w[i - 7]).wrapping_add(s1)
+        }
+        let a = state[0]
+        let b = state[1]
+        let c = state[2]
+        let d = state[3]
+        let e = state[4]
+        let f = state[5]
+        let g = state[6]
+        let h = state[7]
+        for i in 0..64 {
+            let s1 = e.rotate_right(6) ^ e.rotate_right(11) ^ e.rotate_right(25)
+            let ch = (e & f) ^ ((e ^ 0xFFFFFFFF) & g)
+            let t1 = h.wrapping_add(s1).wrapping_add(ch).wrapping_add(k[i]).wrapping_add(w[i])
+            let s0 = a.rotate_right(2) ^ a.rotate_right(13) ^ a.rotate_right(22)
+            let maj = (a & b) ^ (a & c) ^ (b & c)
+            let t2 = s0.wrapping_add(maj)
+            h = g
+            g = f
+            f = e
+            e = d.wrapping_add(t1)
+            d = c
+            c = b
+            b = a
+            a = t1.wrapping_add(t2)
+        }
+        state[0] = state[0].wrapping_add(a)
+        state[1] = state[1].wrapping_add(b)
+        state[2] = state[2].wrapping_add(c)
+        state[3] = state[3].wrapping_add(d)
+        state[4] = state[4].wrapping_add(e)
+        state[5] = state[5].wrapping_add(f)
+        state[6] = state[6].wrapping_add(g)
+        state[7] = state[7].wrapping_add(h)
+        at += 64
+    }
+}
+
+/// Counts the primes below `composite.len` with a sieve in the caller's buffer.
+@export("blood_sieve")
+pub fn sieve(mut composite: [u8]) -> u32 {
+    let limit = composite.len
+    for i in 0..limit { composite[i] = 0 }
+    let count: u32 = 0
+    for n in 2..limit {
+        if composite[n] != 0 { continue }
+        count += 1
+        let m = n * n
+        while m < limit {
+            composite[m] = 1
+            m += n
+        }
+    }
+    count
+}
+
+/// Heapsort in place: indexes the compiler cannot prove in range.
+@export("blood_heapsort")
+pub fn heapsort(mut a: [i32]) {
+    let n = a.len
+    if n < 2 { return }
+    let start = n / 2
+    while start > 0 {
+        start -= 1
+        sift(mut a, start, n)
+    }
+    let end = n
+    while end > 1 {
+        end -= 1
+        let t = a[0]
+        a[0] = a[end]
+        a[end] = t
+        sift(mut a, 0, end)
+    }
+}
+
+fn sift(mut a: [i32], from: u64, end: u64) {
+    let root = from
+    let v = a[root]
+    while root * 2 + 1 < end {
+        let child = root * 2 + 1
+        if child + 1 < end && a[child] < a[child + 1] { child += 1 }
+        if v >= a[child] { break }
+        a[root] = a[child]
+        root = child
+    }
+    a[root] = v
+}
+
+/// `c = a * b` for square `f32` matrices of side `n`.
+@export("blood_matmul")
+pub fn matmul(a: [f32], b: [f32], mut c: [f32], n: u32) {
+    let side = n.to_u64()
+    for i in 0..side {
+        for j in 0..side {
+            let sum: f32 = 0.0
+            for k in 0..side { sum += a[i * side + k] * b[k * side + j] }
+            c[i * side + j] = sum
+        }
+    }
+}
+
+/// Iterations summed over a `side` by `side` picture of the Mandelbrot set: `f32` with no memory.
+@export("blood_mandelbrot")
+pub fn mandelbrot(side: u32, max: u32) -> u32 {
+    let step = 3.0f32 / side.to_f32()
+    let total: u32 = 0
+    for py in 0..side {
+        let cy = py.to_f32() * step - 1.5f32
+        for px in 0..side {
+            let cx = px.to_f32() * step - 2.0f32
+            let x: f32 = 0.0
+            let y: f32 = 0.0
+            let n: u32 = 0
+            while n < max {
+                let xx = x * x
+                let yy = y * y
+                if xx + yy > 4.0f32 { break }
+                y = 2.0f32 * x * y + cy
+                x = xx - yy + cx
+                n += 1
+            }
+            total += n
+        }
+    }
+    total
+}
+
+/// Blends `src` over `dst`, both RGB565, with `alpha` from 0 to 32: what a screen driver does.
+@export("blood_blend565")
+pub fn blend565(mut dst: [u16], src: [u16], alpha: u32) {
+    let keep = 32 - alpha
+    for i in 0..dst.len {
+        let s = src[i].to_u32()
+        let d = dst[i].to_u32()
+        let r = ((s >> 11) * alpha + (d >> 11) * keep) >> 5
+        let g = (((s >> 5) & 63) * alpha + ((d >> 5) & 63) * keep) >> 5
+        let b = ((s & 31) * alpha + (d & 31) * keep) >> 5
+        dst[i] = ((r << 11) | (g << 5) | b).to_u16()
+    }
+}
+
+/// Grows a list on the heap one item at a time, then sums it.
+@export("blood_vec")
+pub fn vec(n: u32) -> u32 {
+    let v: Vec<u32> = []
+    for i in 0..n { v.push(i ^ 21845) }
+    let total: u32 = 0
+    for x in v { total = total.wrapping_add(x) }
+    total
+}
+
+pub fn main() {}

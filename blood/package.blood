@@ -1,0 +1,6 @@
+Package {
+    name: "kernels"
+    version: "0.1.0"
+    entry: "kernels.main"
+    ffi: Ffi { symbols: ["blood_*"] }
+}

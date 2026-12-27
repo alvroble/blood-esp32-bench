@@ -1,0 +1,5 @@
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+# The benchmark keeps core 1 busy for longer than the watchdog likes.
+CONFIG_ESP_TASK_WDT_EN=n
