@@ -1,0 +1,246 @@
+y app      00 00 00010000 00100000
+I (75) boot: End of partition table
+I (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0bf90h ( 49040) map
+I (95) esp_image: segment 1: paddr=0001bfb8 vaddr=3fc91000 size=029a8h ( 10664) load
+I (97) esp_image: segment 2: paddr=0001e968 vaddr=40374000 size=016d0h (  5840) load
+I (102) esp_image: segment 3: paddr=00020040 vaddr=42000040 size=11650h ( 71248) map
+I (121) esp_image: segment 4: paddr=00031698 vaddr=403756d0 size=0b8ech ( 47340) load
+I (132) esp_image: segment 5: paddr=0003cf8c vaddr=50000000 size=00020h (    32) load
+I (137) boot: Loaded app from partition at offset 0x10000
+I (137) boot: Disabling RNG early entropy source...
+I (150) cpu_start: Multicore app
+I (158) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (159) cpu_start: Pro cpu start user code
+I (159) cpu_start: cpu freq: 240000000 Hz
+I (160) app_init: Application information:
+I (164) app_init: Project name:     blood_esp32_bench
+I (169) app_init: App version:      c2bb5e9
+I (173) app_init: Compile time:     Dec 27 2026 15:19:19
+I (178) app_init: ELF file SHA256:  f0d889313...
+I (182) app_init: ESP-IDF:          v5.5.2
+I (186) efuse_init: Min chip rev:     v0.0
+I (190) efuse_init: Max chip rev:     v0.99 
+I (194) efuse_init: Chip rev:         v0.2
+I (198) heap_init: Initializing. RAM available for dynamic allocation:
+I (204) heap_init: At 3FCAD580 len 0003C190 (240 KiB): RAM
+I (209) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (214) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (220) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (225) spi_flash: detected chip: winbond
+I (229) spi_flash: flash io: dio
+W (232) spi_flash: Detected size(16384k) larger than the size in the binary image header(4096k). Using the size in the binary image header.
+I (244) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (250) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (257) main_task: Started on CPU0
+I (267) main_task: Calling app_main()
+BENCH,1,esp32s3,v0.2,240,adonm-b793453,O3,v5.5.2
+RESULT,call,gcc,13002,13002,14068
+RESULT,call,clang,13002,13002,13002
+RESULT,call,checked,20002,20002,20002
+RESULT,call,blood,20002,20002,20010
+RESULT,fib,gcc,422190,422190,423279
+RESULT,fib,clang,514023,514023,514023
+RESULT,fib,checked,971333,971386,972505
+RESULT,fib,blood,1212596,1213599,1213706
+RESULT,crc32,gcc,131098,131098,132153
+RESULT,crc32,clang,229394,229394,230449
+RESULT,crc32,checked,245778,245778,246832
+RESULT,crc32,blood,376897,376897,377951
+RESULT,fnv1a,gcc,147479,147479,148534
+RESULT,fnv1a,clang,245780,245780,246833
+RESULT,fnv1a,checked,245780,245780,246834
+RESULT,fnv1a,blood,409646,409646,410700
+RESULT,sha256,gcc,1174467,1175520,1175521
+RESULT,sha256,clang,1601451,1602479,1603152
+RESULT,sha256,checked,1699001,1700028,1700062
+RESULT,sha256,blood,2315034,2316122,2316128
+RESULT,sieve,gcc,710461,710511,711550
+RESULT,sieve,clang,766851,766893,767905
+RESULT,sieve,checked,1102126,1102154,1103180
+RESULT,sieve,blood,1933745,1934791,1934826
+RESULT,heapsort,gcc,486561,486561,487650
+RESULT,heapsort,clang,454189,454189,455243
+RESULT,heapsort,checked,514984,514984,516038
+RESULT,heapsort,blood,2514544,2514549,2514553
+RESULT,matmul,gcc,409124,409124,410177
+RESULT,matmul,clang,305404,305404,306458
+RESULT,matmul,checked,942850,942891,943905
+RESULT,matmul,blood,2486585,2486590,2486625
+RESULT,mandelbrot,gcc,2420332,2420334,2420336
+RESULT,mandelbrot,clang,2529839,2529843,2529857
+RESULT,mandelbrot,checked,2466250,2466253,2466256
+RESULT,mandelbrot,blood,2470284,2470290,2471299
+RESULT,blend565,gcc,221209,221209,222270
+RESULT,blend565,clang,303126,303126,304186
+RESULT,blend565,checked,909338,909378,910398
+RESULT,blend565,blood,565362,565386,566423
+RESULT,vec,gcc,67972,67972,67972
+RESULT,vec,clang,95890,95890,96896
+RESULT,vec,checked,95932,95932,97145
+RESULT,vec,blood,256892,256892,257898
+BENCH OK,0
+I (5067) main_task: Returned from app_main()
+p      00 00 00010000 00100000
+I (75) boot: End of partition table
+I (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0bf90h ( 49040) map
+I (95) esp_image: segment 1: paddr=0001bfb8 vaddr=3fc91000 size=029a8h ( 10664) load
+I (97) esp_image: segment 2: paddr=0001e968 vaddr=40374000 size=016d0h (  5840) load
+I (102) esp_image: segment 3: paddr=00020040 vaddr=42000040 size=11650h ( 71248) map
+I (121) esp_image: segment 4: paddr=00031698 vaddr=403756d0 size=0b8ech ( 47340) load
+I (132) esp_image: segment 5: paddr=0003cf8c vaddr=50000000 size=00020h (    32) load
+I (137) boot: Loaded app from partition at offset 0x10000
+I (137) boot: Disabling RNG early entropy source...
+I (150) cpu_start: Multicore app
+I (158) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (159) cpu_start: Pro cpu start user code
+I (159) cpu_start: cpu freq: 240000000 Hz
+I (160) app_init: Application information:
+I (164) app_init: Project name:     blood_esp32_bench
+I (169) app_init: App version:      c2bb5e9
+I (173) app_init: Compile time:     Dec 27 2026 15:19:19
+I (178) app_init: ELF file SHA256:  f0d889313...
+I (182) app_init: ESP-IDF:          v5.5.2
+I (186) efuse_init: Min chip rev:     v0.0
+I (190) efuse_init: Max chip rev:     v0.99 
+I (194) efuse_init: Chip rev:         v0.2
+I (198) heap_init: Initializing. RAM available for dynamic allocation:
+I (204) heap_init: At 3FCAD580 len 0003C190 (240 KiB): RAM
+I (209) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (214) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (220) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (225) spi_flash: detected chip: winbond
+I (229) spi_flash: flash io: dio
+W (232) spi_flash: Detected size(16384k) larger than the size in the binary image header(4096k). Using the size in the binary image header.
+I (244) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (250) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (257) main_task: Started on CPU0
+I (267) main_task: Calling app_main()
+BENCH,1,esp32s3,v0.2,240,adonm-b793453,O3,v5.5.2
+RESULT,call,gcc,13002,13002,14068
+RESULT,call,clang,13002,13002,13002
+RESULT,call,checked,20002,20002,20002
+RESULT,call,blood,20002,20002,20010
+RESULT,fib,gcc,422190,422190,423279
+RESULT,fib,clang,514023,514023,514023
+RESULT,fib,checked,971333,971386,972505
+RESULT,fib,blood,1212596,1213599,1213706
+RESULT,crc32,gcc,131098,131098,132153
+RESULT,crc32,clang,229394,229394,230449
+RESULT,crc32,checked,245778,245778,246832
+RESULT,crc32,blood,376897,376897,377951
+RESULT,fnv1a,gcc,147479,147479,148534
+RESULT,fnv1a,clang,245780,245780,246833
+RESULT,fnv1a,checked,245780,245780,246834
+RESULT,fnv1a,blood,409646,409646,410700
+RESULT,sha256,gcc,1174467,1175520,1175521
+RESULT,sha256,clang,1601451,1602479,1603152
+RESULT,sha256,checked,1699001,1700028,1700062
+RESULT,sha256,blood,2315034,2316122,2316128
+RESULT,sieve,gcc,710461,710511,711550
+RESULT,sieve,clang,766851,766893,767905
+RESULT,sieve,checked,1102126,1102154,1103180
+RESULT,sieve,blood,1933745,1934791,1934826
+RESULT,heapsort,gcc,486561,486561,487650
+RESULT,heapsort,clang,454189,454189,455243
+RESULT,heapsort,checked,514984,514984,516038
+RESULT,heapsort,blood,2514544,2514549,2514553
+RESULT,matmul,gcc,409124,409124,410177
+RESULT,matmul,clang,305404,305404,306458
+RESULT,matmul,checked,942850,942891,943905
+RESULT,matmul,blood,2486585,2486590,2486625
+RESULT,mandelbrot,gcc,2420332,2420334,2420336
+RESULT,mandelbrot,clang,2529839,2529843,2529857
+RESULT,mandelbrot,checked,2466250,2466253,2466256
+RESULT,mandelbrot,blood,2470284,2470290,2471299
+RESULT,blend565,gcc,221209,221209,222270
+RESULT,blend565,clang,303126,303126,304186
+RESULT,blend565,checked,909338,909378,910398
+RESULT,blend565,blood,565362,565386,566423
+RESULT,vec,gcc,67972,67972,67972
+RESULT,vec,clang,95890,95890,96896
+RESULT,vec,checked,95932,95932,97145
+RESULT,vec,blood,256892,256892,257898
+BENCH OK,0
+I (5067) main_task: Returned from app_main()
+p      00 00 00010000 00100000
+I (75) boot: End of partition table
+I (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0bf90h ( 49040) map
+I (95) esp_image: segment 1: paddr=0001bfb8 vaddr=3fc91000 size=029a8h ( 10664) load
+I (97) esp_image: segment 2: paddr=0001e968 vaddr=40374000 size=016d0h (  5840) load
+I (102) esp_image: segment 3: paddr=00020040 vaddr=42000040 size=11650h ( 71248) map
+I (121) esp_image: segment 4: paddr=00031698 vaddr=403756d0 size=0b8ech ( 47340) load
+I (132) esp_image: segment 5: paddr=0003cf8c vaddr=50000000 size=00020h (    32) load
+I (137) boot: Loaded app from partition at offset 0x10000
+I (137) boot: Disabling RNG early entropy source...
+I (150) cpu_start: Multicore app
+I (158) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (159) cpu_start: Pro cpu start user code
+I (159) cpu_start: cpu freq: 240000000 Hz
+I (160) app_init: Application information:
+I (164) app_init: Project name:     blood_esp32_bench
+I (169) app_init: App version:      c2bb5e9
+I (173) app_init: Compile time:     Dec 27 2026 15:19:19
+I (178) app_init: ELF file SHA256:  f0d889313...
+I (182) app_init: ESP-IDF:          v5.5.2
+I (186) efuse_init: Min chip rev:     v0.0
+I (190) efuse_init: Max chip rev:     v0.99 
+I (194) efuse_init: Chip rev:         v0.2
+I (198) heap_init: Initializing. RAM available for dynamic allocation:
+I (204) heap_init: At 3FCAD580 len 0003C190 (240 KiB): RAM
+I (209) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (214) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (220) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (225) spi_flash: detected chip: winbond
+I (229) spi_flash: flash io: dio
+W (232) spi_flash: Detected size(16384k) larger than the size in the binary image header(4096k). Using the size in the binary image header.
+I (244) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (250) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (257) main_task: Started on CPU0
+I (267) main_task: Calling app_main()
+BENCH,1,esp32s3,v0.2,240,adonm-b793453,O3,v5.5.2
+RESULT,call,gcc,13002,13002,14068
+RESULT,call,clang,13002,13002,13002
+RESULT,call,checked,20002,20002,20002
+RESULT,call,blood,20002,20002,20010
+RESULT,fib,gcc,422190,422190,423279
+RESULT,fib,clang,514023,514023,514023
+RESULT,fib,checked,971333,971386,972505
+RESULT,fib,blood,1212596,1213599,1213706
+RESULT,crc32,gcc,131098,131098,132153
+RESULT,crc32,clang,229394,229394,230449
+RESULT,crc32,checked,245778,245778,246832
+RESULT,crc32,blood,376897,376897,377951
+RESULT,fnv1a,gcc,147479,147479,148534
+RESULT,fnv1a,clang,245780,245780,246833
+RESULT,fnv1a,checked,245780,245780,246834
+RESULT,fnv1a,blood,409646,409646,410700
+RESULT,sha256,gcc,1174467,1175520,1175521
+RESULT,sha256,clang,1601451,1602479,1603152
+RESULT,sha256,checked,1699001,1700028,1700062
+RESULT,sha256,blood,2315034,2316122,2316128
+RESULT,sieve,gcc,710461,710511,711550
+RESULT,sieve,clang,766851,766893,767905
+RESULT,sieve,checked,1102126,1102154,1103180
+RESULT,sieve,blood,1933745,1934791,1934826
+RESULT,heapsort,gcc,486561,486561,487650
+RESULT,heapsort,clang,454189,454189,455243
+RESULT,heapsort,checked,514984,514984,516038
+RESULT,heapsort,blood,2514544,2514549,2514553
+RESULT,matmul,gcc,409124,409124,410177
+RESULT,matmul,clang,305404,305404,306458
+RESULT,matmul,checked,942850,942891,943905
+RESULT,matmul,blood,2486585,2486590,2486625
+RESULT,mandelbrot,gcc,2420332,2420334,2420336
+RESULT,mandelbrot,clang,2529839,2529843,2529857
+RESULT,mandelbrot,checked,2466250,2466253,2466256
+RESULT,mandelbrot,blood,2470284,2470290,2471299
+RESULT,blend565,gcc,221209,221209,222270
+RESULT,blend565,clang,303126,303126,304186
+RESULT,blend565,checked,909338,909378,910398
+RESULT,blend565,blood,565362,565386,566423
+RESULT,vec,gcc,67972,67972,67972
+RESULT,vec,clang,95890,95890,96896
+RESULT,vec,checked,95932,95932,97145
+RESULT,vec,blood,256892,256892,257898
+BENCH OK,0
+I (5067) main_task: Returned from app_main()
