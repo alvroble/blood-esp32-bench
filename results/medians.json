@@ -1,0 +1,500 @@
+[
+ {
+  "chip": "esp32s3",
+  "revision": "v0.2",
+  "mhz": 240,
+  "port": "alvroble-feb10b9",
+  "opt": "O3",
+  "idf": "v5.5.2",
+  "boots": 3,
+  "median_cycles": {
+   "call": {
+    "gcc": 13002,
+    "clang": 14002,
+    "checked": 22002,
+    "blood": 853069
+   },
+   "fib": {
+    "gcc": 422190,
+    "clang": 554616,
+    "checked": 1114616,
+    "blood": 1214368
+   },
+   "crc32": {
+    "gcc": 131098,
+    "clang": 213012,
+    "checked": 229396,
+    "blood": 410517
+   },
+   "fnv1a": {
+    "gcc": 147479,
+    "clang": 262163,
+    "checked": 262163,
+    "blood": 476032
+   },
+   "sha256": {
+    "gcc": 1175520,
+    "clang": 1529524,
+    "checked": 1682623,
+    "blood": 2450565
+   },
+   "sieve": {
+    "gcc": 710508,
+    "clang": 766893,
+    "checked": 1045902,
+    "blood": 2193053
+   },
+   "heapsort": {
+    "gcc": 486561,
+    "clang": 452719,
+    "checked": 511159,
+    "blood": 1998993
+   },
+   "matmul": {
+    "gcc": 409124,
+    "clang": 469309,
+    "checked": 1057804,
+    "blood": 2784462
+   },
+   "mandelbrot": {
+    "gcc": 2420334,
+    "clang": 2805866,
+    "checked": 2925308,
+    "blood": 3014077
+   },
+   "blend565": {
+    "gcc": 221209,
+    "clang": 344084,
+    "checked": 1048604,
+    "blood": 549826
+   },
+   "vec": {
+    "gcc": 65438,
+    "clang": 101366,
+    "checked": 101418,
+    "blood": 240373
+   }
+  },
+  "flash_and_ram_bytes": {
+   "blood_with_runtime": 35183,
+   "clang": 1904,
+   "checked": 1940,
+   "gcc": 1739
+  }
+ },
+ {
+  "chip": "esp32s3",
+  "revision": "v0.2",
+  "mhz": 240,
+  "port": "alvroble-feb10b9",
+  "opt": "Os",
+  "idf": "v5.5.2",
+  "boots": 3,
+  "median_cycles": {
+   "call": {
+    "gcc": 13002,
+    "clang": 14002,
+    "checked": 22002,
+    "blood": 855071
+   },
+   "fib": {
+    "gcc": 422190,
+    "clang": 554616,
+    "checked": 1114616,
+    "blood": 1134209
+   },
+   "crc32": {
+    "gcc": 131098,
+    "clang": 213012,
+    "checked": 229396,
+    "blood": 738240
+   },
+   "fnv1a": {
+    "gcc": 147479,
+    "clang": 262166,
+    "checked": 262166,
+    "blood": 525209
+   },
+   "sha256": {
+    "gcc": 1175520,
+    "clang": 1597892,
+    "checked": 1691836,
+    "blood": 2310788
+   },
+   "sieve": {
+    "gcc": 710510,
+    "clang": 832296,
+    "checked": 989636,
+    "blood": 2060522
+   },
+   "heapsort": {
+    "gcc": 486561,
+    "clang": 486688,
+    "checked": 602745,
+    "blood": 1885210
+   },
+   "matmul": {
+    "gcc": 409124,
+    "clang": 469309,
+    "checked": 1127999,
+    "blood": 3339474
+   },
+   "mandelbrot": {
+    "gcc": 2420334,
+    "clang": 2823148,
+    "checked": 2929530,
+    "blood": 2844549
+   },
+   "blend565": {
+    "gcc": 221209,
+    "clang": 344084,
+    "checked": 1048604,
+    "blood": 664542
+   },
+   "vec": {
+    "gcc": 65438,
+    "clang": 105377,
+    "checked": 113404,
+    "blood": 220846
+   }
+  },
+  "flash_and_ram_bytes": {
+   "blood_with_runtime": 33738,
+   "clang": 1346,
+   "checked": 1851,
+   "gcc": 1739
+  }
+ },
+ {
+  "chip": "esp32s3",
+  "revision": "v0.2",
+  "mhz": 240,
+  "port": "adonm-b793453",
+  "opt": "O3",
+  "idf": "v5.5.2",
+  "boots": 3,
+  "median_cycles": {
+   "call": {
+    "gcc": 13002,
+    "clang": 13002,
+    "checked": 20002,
+    "blood": 20002
+   },
+   "fib": {
+    "gcc": 422190,
+    "clang": 514023,
+    "checked": 971386,
+    "blood": 1213599
+   },
+   "crc32": {
+    "gcc": 131098,
+    "clang": 229394,
+    "checked": 245778,
+    "blood": 376897
+   },
+   "fnv1a": {
+    "gcc": 147479,
+    "clang": 245780,
+    "checked": 245780,
+    "blood": 409646
+   },
+   "sha256": {
+    "gcc": 1175520,
+    "clang": 1602479,
+    "checked": 1700028,
+    "blood": 2316122
+   },
+   "sieve": {
+    "gcc": 710511,
+    "clang": 766893,
+    "checked": 1102154,
+    "blood": 1934791
+   },
+   "heapsort": {
+    "gcc": 486561,
+    "clang": 454189,
+    "checked": 514984,
+    "blood": 2514549
+   },
+   "matmul": {
+    "gcc": 409124,
+    "clang": 305404,
+    "checked": 942891,
+    "blood": 2486590
+   },
+   "mandelbrot": {
+    "gcc": 2420334,
+    "clang": 2529843,
+    "checked": 2466253,
+    "blood": 2470290
+   },
+   "blend565": {
+    "gcc": 221209,
+    "clang": 303126,
+    "checked": 909378,
+    "blood": 565386
+   },
+   "vec": {
+    "gcc": 67972,
+    "clang": 95890,
+    "checked": 95932,
+    "blood": 256892
+   }
+  },
+  "flash_and_ram_bytes": {
+   "blood_with_runtime": 26943,
+   "clang": 1850,
+   "checked": 1831,
+   "gcc": 1739
+  }
+ },
+ {
+  "chip": "esp32s3",
+  "revision": "v0.2",
+  "mhz": 240,
+  "port": "adonm-b793453",
+  "opt": "Os",
+  "idf": "v5.5.2",
+  "boots": 3,
+  "median_cycles": {
+   "call": {
+    "gcc": 13002,
+    "clang": 13002,
+    "checked": 20002,
+    "blood": 20002
+   },
+   "fib": {
+    "gcc": 422190,
+    "clang": 514023,
+    "checked": 971391,
+    "blood": 1133442
+   },
+   "crc32": {
+    "gcc": 131098,
+    "clang": 229394,
+    "checked": 245778,
+    "blood": 721002
+   },
+   "fnv1a": {
+    "gcc": 147479,
+    "clang": 245784,
+    "checked": 245784,
+    "blood": 458789
+   },
+   "sha256": {
+    "gcc": 1175520,
+    "clang": 1647804,
+    "checked": 1688504,
+    "blood": 2379104
+   },
+   "sieve": {
+    "gcc": 710510,
+    "clang": 832297,
+    "checked": 1089199,
+    "blood": 2683295
+   },
+   "heapsort": {
+    "gcc": 486561,
+    "clang": 509397,
+    "checked": 612872,
+    "blood": 2183543
+   },
+   "matmul": {
+    "gcc": 409124,
+    "clang": 305404,
+    "checked": 942891,
+    "blood": 2760071
+   },
+   "mandelbrot": {
+    "gcc": 2420333,
+    "clang": 2543746,
+    "checked": 2478478,
+    "blood": 2478530
+   },
+   "blend565": {
+    "gcc": 221209,
+    "clang": 303126,
+    "checked": 909379,
+    "blood": 704650
+   },
+   "vec": {
+    "gcc": 67972,
+    "clang": 99924,
+    "checked": 103911,
+    "blood": 261532
+   }
+  },
+  "flash_and_ram_bytes": {
+   "blood_with_runtime": 26189,
+   "clang": 1307,
+   "checked": 1794,
+   "gcc": 1739
+  }
+ },
+ {
+  "chip": "esp32p4",
+  "revision": "v1.0",
+  "mhz": 360,
+  "port": "alvroble-feb10b9",
+  "opt": "O3",
+  "idf": "v5.5.2",
+  "boots": 3,
+  "median_cycles": {
+   "call": {
+    "gcc": 11008,
+    "clang": 12008,
+    "checked": 13014,
+    "blood": 717037
+   },
+   "fib": {
+    "gcc": 498415,
+    "clang": 627623,
+    "checked": 935077,
+    "blood": 999699
+   },
+   "crc32": {
+    "gcc": 180442,
+    "clang": 180441,
+    "checked": 196823,
+    "blood": 345185
+   },
+   "fnv1a": {
+    "gcc": 163939,
+    "clang": 163937,
+    "checked": 163936,
+    "blood": 312233
+   },
+   "sha256": {
+    "gcc": 1310069,
+    "clang": 1248661,
+    "checked": 1299569,
+    "blood": 1426118
+   },
+   "sieve": {
+    "gcc": 470701,
+    "clang": 552778,
+    "checked": 584649,
+    "blood": 1134280
+   },
+   "heapsort": {
+    "gcc": 464914,
+    "clang": 502222,
+    "checked": 539598,
+    "blood": 1075433
+   },
+   "matmul": {
+    "gcc": 308606,
+    "clang": 342336,
+    "checked": 705871,
+    "blood": 1338789
+   },
+   "mandelbrot": {
+    "gcc": 1817608,
+    "clang": 2023005,
+    "checked": 2298297,
+    "blood": 2028680
+   },
+   "blend565": {
+    "gcc": 245790,
+    "clang": 245791,
+    "checked": 491550,
+    "blood": 361268
+   },
+   "vec": {
+    "gcc": 60320,
+    "clang": 72059,
+    "checked": 72305,
+    "blood": 168276
+   }
+  },
+  "flash_and_ram_bytes": {
+   "blood_with_runtime": 34403,
+   "clang": 2238,
+   "checked": 1896,
+   "gcc": 2368
+  }
+ },
+ {
+  "chip": "esp32p4",
+  "revision": "v1.0",
+  "mhz": 360,
+  "port": "alvroble-feb10b9",
+  "opt": "Os",
+  "idf": "v5.5.2",
+  "boots": 3,
+  "median_cycles": {
+   "call": {
+    "gcc": 11008,
+    "clang": 12008,
+    "checked": 13014,
+    "blood": 714738
+   },
+   "fib": {
+    "gcc": 498415,
+    "clang": 627626,
+    "checked": 1006179,
+    "blood": 999694
+   },
+   "crc32": {
+    "gcc": 180444,
+    "clang": 180445,
+    "checked": 196826,
+    "blood": 312406
+   },
+   "fnv1a": {
+    "gcc": 163939,
+    "clang": 163939,
+    "checked": 163937,
+    "blood": 312231
+   },
+   "sha256": {
+    "gcc": 1310067,
+    "clang": 1249441,
+    "checked": 1300880,
+    "blood": 1459331
+   },
+   "sieve": {
+    "gcc": 474880,
+    "clang": 555212,
+    "checked": 603261,
+    "blood": 1065481
+   },
+   "heapsort": {
+    "gcc": 464914,
+    "clang": 516440,
+    "checked": 652125,
+    "blood": 1092722
+   },
+   "matmul": {
+    "gcc": 308606,
+    "clang": 341313,
+    "checked": 705871,
+    "blood": 1143096
+   },
+   "mandelbrot": {
+    "gcc": 1817616,
+    "clang": 2024827,
+    "checked": 2310526,
+    "blood": 2042577
+   },
+   "blend565": {
+    "gcc": 245790,
+    "clang": 245792,
+    "checked": 491561,
+    "blood": 353089
+   },
+   "vec": {
+    "gcc": 60396,
+    "clang": 68177,
+    "checked": 76341,
+    "blood": 137483
+   }
+  },
+  "flash_and_ram_bytes": {
+   "blood_with_runtime": 33783,
+   "clang": 1566,
+   "checked": 1870,
+   "gcc": 2368
+  }
+ }
+]

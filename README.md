@@ -8,7 +8,9 @@ times it against C on real ESP32 chips, inside a normal ESP-IDF app. It works wi
 | [alvroble/blood-esp](https://github.com/alvroble/blood-esp) | yes | yes | Espressif 22.1.4 |
 | [adonm/blood](https://github.com/adonm/blood/tree/xtensa-esp32s3), branch `xtensa-esp32s3` | yes | no | Espressif 19.1.2 |
 
-Results from real boards will go in [`results/`](results). QEMU can check the answers, but its timings mean nothing.
+On real boards, Blood at `-O3` took 2.3 times as long as C from the same clang on the ESP32-S3 and 1.8 times on the ESP32-P4
+(geometric mean of ten kernels). [`results/`](results) has every number. QEMU can check the answers, but its timings mean
+nothing.
 
 ## What it compares
 
