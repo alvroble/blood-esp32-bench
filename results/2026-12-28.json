@@ -3,6 +3,338 @@
   "chip": "esp32s3",
   "revision": "v0.2",
   "mhz": 240,
+  "port": "alvroble-ba61f5d",
+  "opt": "O3",
+  "idf": "v5.5.7",
+  "boots": 3,
+  "median_cycles": {
+   "call": {
+    "gcc": 13002,
+    "clang": 14002,
+    "checked": 22002,
+    "blood": 208002
+   },
+   "fib": {
+    "gcc": 422190,
+    "clang": 554616,
+    "checked": 1114616,
+    "blood": 833128
+   },
+   "crc32": {
+    "gcc": 131098,
+    "clang": 213012,
+    "checked": 229396,
+    "blood": 229643
+   },
+   "fnv1a": {
+    "gcc": 147483,
+    "clang": 262163,
+    "checked": 262163,
+    "blood": 262374
+   },
+   "sha256": {
+    "gcc": 1171165,
+    "clang": 1529522,
+    "checked": 1682620,
+    "blood": 1518058
+   },
+   "sieve": {
+    "gcc": 710510,
+    "clang": 766894,
+    "checked": 1045902,
+    "blood": 673417
+   },
+   "heapsort": {
+    "gcc": 486561,
+    "clang": 452719,
+    "checked": 511159,
+    "blood": 513310
+   },
+   "matmul": {
+    "gcc": 409124,
+    "clang": 469309,
+    "checked": 1057803,
+    "blood": 564793
+   },
+   "mandelbrot": {
+    "gcc": 2333921,
+    "clang": 2805863,
+    "checked": 2925303,
+    "blood": 2823325
+   },
+   "blend565": {
+    "gcc": 221209,
+    "clang": 344084,
+    "checked": 1048604,
+    "blood": 360730
+   },
+   "vec": {
+    "gcc": 65502,
+    "clang": 101430,
+    "checked": 101482,
+    "blood": 119661
+   }
+  },
+  "flash_and_ram_bytes": {
+   "blood_with_runtime": 35191,
+   "clang": 1904,
+   "checked": 1940,
+   "gcc": 1739
+  }
+ },
+ {
+  "chip": "esp32s3",
+  "revision": "v0.2",
+  "mhz": 240,
+  "port": "alvroble-ba61f5d",
+  "opt": "Os",
+  "idf": "v5.5.7",
+  "boots": 3,
+  "median_cycles": {
+   "call": {
+    "gcc": 13002,
+    "clang": 14002,
+    "checked": 22002,
+    "blood": 210002
+   },
+   "fib": {
+    "gcc": 422190,
+    "clang": 554616,
+    "checked": 1114616,
+    "blood": 833130
+   },
+   "crc32": {
+    "gcc": 131098,
+    "clang": 213012,
+    "checked": 229396,
+    "blood": 246025
+   },
+   "fnv1a": {
+    "gcc": 147483,
+    "clang": 262166,
+    "checked": 262166,
+    "blood": 262379
+   },
+   "sha256": {
+    "gcc": 1171164,
+    "clang": 1597888,
+    "checked": 1691832,
+    "blood": 1561340
+   },
+   "sieve": {
+    "gcc": 710510,
+    "clang": 832296,
+    "checked": 989639,
+    "blood": 791540
+   },
+   "heapsort": {
+    "gcc": 486561,
+    "clang": 486688,
+    "checked": 602747,
+    "blood": 557002
+   },
+   "matmul": {
+    "gcc": 409124,
+    "clang": 469309,
+    "checked": 1127997,
+    "blood": 907154
+   },
+   "mandelbrot": {
+    "gcc": 2333920,
+    "clang": 2823148,
+    "checked": 2929522,
+    "blood": 2917335
+   },
+   "blend565": {
+    "gcc": 221209,
+    "clang": 344084,
+    "checked": 1048604,
+    "blood": 393504
+   },
+   "vec": {
+    "gcc": 65502,
+    "clang": 105441,
+    "checked": 113468,
+    "blood": 116011
+   }
+  },
+  "flash_and_ram_bytes": {
+   "blood_with_runtime": 33445,
+   "clang": 1346,
+   "checked": 1851,
+   "gcc": 1739
+  }
+ },
+ {
+  "chip": "esp32p4",
+  "revision": "v1.0",
+  "mhz": 360,
+  "port": "alvroble-c823b3b",
+  "opt": "O3",
+  "idf": "v5.5.2",
+  "boots": 3,
+  "median_cycles": {
+   "call": {
+    "gcc": 12007,
+    "clang": 11007,
+    "checked": 14010,
+    "blood": 169015
+   },
+   "fib": {
+    "gcc": 498826,
+    "clang": 705133,
+    "checked": 948542,
+    "blood": 1020968
+   },
+   "crc32": {
+    "gcc": 180436,
+    "clang": 180439,
+    "checked": 196825,
+    "blood": 180784
+   },
+   "fnv1a": {
+    "gcc": 163926,
+    "clang": 163933,
+    "checked": 163930,
+    "blood": 164267
+   },
+   "sha256": {
+    "gcc": 1310071,
+    "clang": 1248383,
+    "checked": 1299855,
+    "blood": 1219622
+   },
+   "sieve": {
+    "gcc": 473906,
+    "clang": 554471,
+    "checked": 591000,
+    "blood": 462947
+   },
+   "heapsort": {
+    "gcc": 453042,
+    "clang": 506039,
+    "checked": 539595,
+    "blood": 562173
+   },
+   "matmul": {
+    "gcc": 308606,
+    "clang": 341313,
+    "checked": 710091,
+    "blood": 472606
+   },
+   "mandelbrot": {
+    "gcc": 1816317,
+    "clang": 2024737,
+    "checked": 2297272,
+    "blood": 2023235
+   },
+   "blend565": {
+    "gcc": 245787,
+    "clang": 245796,
+    "checked": 491550,
+    "blood": 254238
+   },
+   "vec": {
+    "gcc": 60495,
+    "clang": 72401,
+    "checked": 72473,
+    "blood": 94296
+   }
+  },
+  "flash_and_ram_bytes": {
+   "blood_with_runtime": 35003,
+   "clang": 2238,
+   "checked": 1896,
+   "gcc": 2368
+  }
+ },
+ {
+  "chip": "esp32p4",
+  "revision": "v1.0",
+  "mhz": 360,
+  "port": "alvroble-c823b3b",
+  "opt": "Os",
+  "idf": "v5.5.2",
+  "boots": 3,
+  "median_cycles": {
+   "call": {
+    "gcc": 12007,
+    "clang": 11007,
+    "checked": 14010,
+    "blood": 173011
+   },
+   "fib": {
+    "gcc": 498826,
+    "clang": 694770,
+    "checked": 994009,
+    "blood": 1020968
+   },
+   "crc32": {
+    "gcc": 180436,
+    "clang": 180439,
+    "checked": 196822,
+    "blood": 213576
+   },
+   "fnv1a": {
+    "gcc": 163926,
+    "clang": 163935,
+    "checked": 163935,
+    "blood": 164255
+   },
+   "sha256": {
+    "gcc": 1310071,
+    "clang": 1249715,
+    "checked": 1299570,
+    "blood": 1209255
+   },
+   "sieve": {
+    "gcc": 473904,
+    "clang": 553916,
+    "checked": 598922,
+    "blood": 524569
+   },
+   "heapsort": {
+    "gcc": 452748,
+    "clang": 520257,
+    "checked": 648418,
+    "blood": 619991
+   },
+   "matmul": {
+    "gcc": 308606,
+    "clang": 342336,
+    "checked": 710088,
+    "blood": 614681
+   },
+   "mandelbrot": {
+    "gcc": 1816294,
+    "clang": 2024947,
+    "checked": 2313583,
+    "blood": 2039164
+   },
+   "blend565": {
+    "gcc": 245790,
+    "clang": 245794,
+    "checked": 491554,
+    "blood": 303390
+   },
+   "vec": {
+    "gcc": 60527,
+    "clang": 76409,
+    "checked": 68551,
+    "blood": 93484
+   }
+  },
+  "flash_and_ram_bytes": {
+   "blood_with_runtime": 33721,
+   "clang": 1566,
+   "checked": 1870,
+   "gcc": 2368
+  }
+ },
+ {
+  "chip": "esp32s3",
+  "revision": "v0.2",
+  "mhz": 240,
   "port": "adonm-5ea160d",
   "opt": "O3",
   "idf": "v5.5.2",
